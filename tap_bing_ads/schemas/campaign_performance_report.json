@@ -178,6 +178,12 @@
         "string"
       ]
     },
+    "GoalId": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
     "GoalType": {
       "type": [
         "null",
