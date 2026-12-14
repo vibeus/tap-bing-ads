@@ -1,5 +1,30 @@
 # Changelog
 
+## 3.0.0
+  * Migrated Microsoft Advertising (Bing Ads) from SOAP SDK to REST API, removing SDK dependency.[#133](https://github.com/singer-io/tap-bing-ads/pull/133)
+  * Refactored the Microsoft Advertising integration.
+  * Unauthorized streams (HTTP 403) are silently excluded from the catalog during discovery.
+  * Metadata fields updated for parent streams.
+  * Python version upgrade to version 3.12 in circleci.
+
+## 2.4.1
+  * Bump bingads from 13.0.11.1 to 13.0.28
+  * Unpin setuptools
+  * Update complexType handling
+
+## 2.4.0
+  * Adds a CampaignType `Audience` to the call to GetCampaignsByAccountId to fetch relevant campaigns [#134](https://github.com/singer-io/tap-bing-ads/pull/134)
+  * update singer-python, requests
+
+# 2.3.3
+  * Bump requests to 2.33.0 for security updates [#127](https://github.com/singer-io/tap-bing-ads/pull/127)
+
+## 2.3.2
+  * Dependency upgrades [#119](https://github.com/singer-io/tap-bing-ads/pull/119)
+
+## 2.3.1
+  * Remove stringcase dependency [#114](https://github.com/singer-io/tap-bing-ads/pull/114)
+
 ## 2.3.0
   *Updates to run on python 3.11.7 [#113](https://github.com/singer-io/tap-bing-ads/pull/113)
 
